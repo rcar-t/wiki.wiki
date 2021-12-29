@@ -39,8 +39,6 @@ Out-of-order events that arrive outside of the grace period are considered late,
 
 Delay of an event is determined by `stream_time - event_time`, or how far after the current stream time did the late event arrive. 
 
-![time-concepts-late-input](uploads/448d6948cb170eabd0ca0c21934b40a8/time-concepts-late-input.png)
-
 ## Windowing 
 There are four types of windows in Kafka Streams: [Hopping](#hopping-window), [Tumbling](#tumbling-window), [Session](#session-window), and [Sliding](#sliding-window). 
 
