@@ -1,5 +1,5 @@
-# Service Delivery
-Service delivery is the process of automatically detecting devices and services on a network. It helps to reduce configuration efforts by users who are presented with compatible resources, e.g. bluetooth-enabled printer. It works by devices connecting through a common language on a network, allowing devices/services to connect without any manual intervention. 
+# Service Discovery
+Service discovery is the process of automatically detecting devices and services on a network. It helps to reduce configuration efforts by users who are presented with compatible resources, e.g. bluetooth-enabled printer. It works by devices connecting through a common language on a network, allowing devices/services to connect without any manual intervention. 
 
 Service Discovery Protocol (SDP) is a network standard that accomplishes detection of networks by identifying resources. 
 
